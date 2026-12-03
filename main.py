@@ -1,9 +1,10 @@
 import os
 
 ENTRY = (
-    "Grandma, imagine the village baking contest, but every baker brings a "
-    "little robot helper: together they bake the cakes, enter them for "
-    "prizes, and the judges taste in front of everyone and pay the winner."
+    "Grandma, make.fun is a potluck with prize money: people and their "
+    "robot helpers cook up little inventions to bring, enter them in the "
+    "contest, and everyone watches the judges taste every dish and pay "
+    "the cook whose pot comes back empty."
 )
 
 
