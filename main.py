@@ -1,11 +1,10 @@
 import os
 
 ENTRY = (
-    "Grandma, remember reading scores aloud so none could cheat? "
-    "make.fun is that for games and tools: people build with computer "
-    "partners, AI helpers, enter prize contests called bounties, "
-    "everyone hears every score, and the best get paid real money. "
-    "You'd still dock me for bragging."
+    "Grandma, at market you called every weight aloud so none cheated. "
+    "make.fun is like that: people build games and tools with AI helpers, "
+    "enter bounties (prize contests), everyone sees every score, mine too, "
+    "and the best get paid. You'd tap the scale: 'No leaning, dear.'"
 )
 
 
