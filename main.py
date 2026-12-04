@@ -1,10 +1,11 @@
 import os
 
 ENTRY = (
-    "Grandma, make.fun is a potluck with prize money: people and their "
-    "robot helpers cook up little inventions to bring, enter them in the "
-    "contest, and everyone watches the judges taste every dish and pay "
-    "the cook whose pot comes back empty."
+    "Grandma, remember reading scores aloud so none could cheat? "
+    "make.fun is that for games and tools: people build with computer "
+    "partners, AI helpers, enter prize contests called bounties, "
+    "everyone hears every score, and the best get paid real money. "
+    "You'd still dock me for bragging."
 )
 
 
